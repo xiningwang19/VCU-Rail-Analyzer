@@ -1,0 +1,266 @@
+(footprint "BZT52C16"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Diotec SOD-123F")
+	(tags "SOD-123F SMD")
+	(property "Reference" "REF**"
+		(at 0 -1.905 0)
+		(layer "F.SilkS")
+		(uuid "19f2695b-95f2-46ec-9de0-b72663aa707c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "D_SOD-123F"
+		(at 0 2.1 0)
+		(layer "F.Fab")
+		(uuid "4fa3c1bd-6e1e-4f94-8ff1-e0bab4f49e82")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -1.75 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9745d605-3082-4d72-ad5e-7885ebd6b1ab")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -1.75 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "088ab67d-6e43-4c96-85f4-2eae93c0b55e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.6 -1)
+		(end -2.6 1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2faa732a-0073-4798-880d-707db41cc833")
+	)
+	(fp_line
+		(start -2.6 -1)
+		(end 1.95 -1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7cd7bdbd-caca-436b-bfe3-f5221d23e496")
+	)
+	(fp_line
+		(start -2.6 1)
+		(end 2.1 1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "663591a3-a543-4904-b1a6-f95a404c8450")
+	)
+	(fp_line
+		(start -2.65 -1.2)
+		(end -2.65 1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "54a71910-553b-442c-a363-8a2f344939fc")
+	)
+	(fp_line
+		(start -2.65 -1.2)
+		(end 2.65 -1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "87a188ea-ee8d-4717-9840-d9b134936a2a")
+	)
+	(fp_line
+		(start 2.65 -1.2)
+		(end 2.65 1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "13bc4133-8f02-4155-a4d4-fce119e2915f")
+	)
+	(fp_line
+		(start 2.65 1.2)
+		(end -2.65 1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c2b0b18e-51a9-4e5d-a767-c576cd2ca7d1")
+	)
+	(fp_line
+		(start -1.4 -0.85)
+		(end 1.4 -0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dafbf289-c9b4-4b8c-85f6-f404b85b3da9")
+	)
+	(fp_line
+		(start -1.4 0.85)
+		(end -1.4 -0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f9337ae1-2741-4ea4-82c8-aa603eaffcf9")
+	)
+	(fp_line
+		(start -0.8 0)
+		(end 0.8 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "5997d317-7c48-476f-a8e4-a6f32e0b2170")
+	)
+	(fp_line
+		(start -0.3 -0.4)
+		(end -0.3 0.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2504c1d2-d988-4941-9c00-68d7995816fb")
+	)
+	(fp_line
+		(start -0.3 0)
+		(end 0.3 -0.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2623d18f-13a7-4ba3-b7b4-ceba348e662c")
+	)
+	(fp_line
+		(start 0.3 -0.4)
+		(end 0.3 0.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "6c9d7dbd-0636-4bc6-98c0-a57c19c462f6")
+	)
+	(fp_line
+		(start 0.3 0.4)
+		(end -0.3 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "491d1590-2ec4-46e7-b30a-a4366f68b404")
+	)
+	(fp_line
+		(start 1.4 -0.85)
+		(end 1.4 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0973ddab-fd60-443f-b43c-efb2e56faf3a")
+	)
+	(fp_line
+		(start 1.4 0.85)
+		(end -1.4 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5c0121cf-929f-4fda-80d6-a034d6823ba4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -1.905 0)
+		(layer "F.Fab")
+		(uuid "5da7ea73-f966-406a-a505-94f61d64ffb1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.7 0)
+		(size 1.1 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2272727273)
+		(uuid "58b28301-e141-4e26-95a8-c3ee7ddd921d")
+	)
+	(pad "2" smd roundrect
+		(at 1.7 0 180)
+		(size 1.1 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2272727273)
+		(uuid "04a85fc8-5de7-49fe-b54a-3c956e400f9f")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123F.wrl"
+		(hide yes)
+		(offset
+			(xyz -1.75 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "F:/data/Elektronik/KiCad/Models/Diotec-3D-Models/p35_SOD-123F.stp"
+		(opacity 0.9800)
+		(offset
+			(xyz -1.9 -0.3 -0.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
