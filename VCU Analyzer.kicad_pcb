@@ -499,7 +499,7 @@
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "07d309d9-c800-4417-b8d8-8a2f2c76c9d0")
-		(at 130.075 93.77)
+		(at 151 92.5)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U2"
@@ -1532,7 +1532,7 @@
 	(footprint "Package_QFP:LQFP-32_7x7mm_P0.8mm"
 		(layer "F.Cu")
 		(uuid "2ba78bd8-13ac-4452-847a-3768c96262b1")
-		(at 131.555 84.705)
+		(at 138.5 78)
 		(descr "LQFP, 32 Pin (https://www.nxp.com/docs/en/package-information/SOT358-1.pdf)")
 		(tags "LQFP QFP")
 		(property "Reference" "U3"
@@ -5797,7 +5797,7 @@
 	(footprint "footprints:DCK5_TEX"
 		(layer "F.Cu")
 		(uuid "6aba7038-c0d0-4a2c-b45d-b88497b098a9")
-		(at 136.6796 92.3197)
+		(at 135 91.5)
 		(tags "TLV3201AQDCKRQ1 ")
 		(property "Reference" "U1"
 			(at 0 0 0)
@@ -7981,7 +7981,7 @@
 	(footprint "footprints1:CONN_8p94X6p5X3p16_12L_GCC"
 		(layer "F.Cu")
 		(uuid "920ac997-5ebc-4f46-a92c-9a6cbff96dd2")
-		(at 134.374032 105.507234)
+		(at 142 107.5)
 		(tags "USB4215-03-A ")
 		(property "Reference" "J1"
 			(at 0 -3.42392 0)
@@ -7996,7 +7996,7 @@
 			)
 		)
 		(property "Value" "USB4215-03-A"
-			(at 0 -3.42392 0)
+			(at 0 -5 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "8cf0ff70-fc21-4629-afc0-14cce62f5209")
